@@ -1,0 +1,3660 @@
+{
+  "version": 6,
+  "products": [
+    {
+      "id": "wheat",
+      "name": "Wheat",
+      "category": "primary",
+      "facilityId": "field",
+      "facilityName": "Field",
+      "baseTimeSec": 120,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/plants/wheat.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 0
+    },
+    {
+      "id": "corn",
+      "name": "Corn",
+      "category": "primary",
+      "facilityId": "field",
+      "facilityName": "Field",
+      "baseTimeSec": 300,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/plants/corn.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 1
+    },
+    {
+      "id": "carrot",
+      "name": "Carrot",
+      "category": "primary",
+      "facilityId": "field",
+      "facilityName": "Field",
+      "baseTimeSec": 600,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/plants/carrot.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 2
+    },
+    {
+      "id": "sugarcane",
+      "name": "Sugarcane",
+      "category": "primary",
+      "facilityId": "field",
+      "facilityName": "Field",
+      "baseTimeSec": 1200,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/plants/sugarcane.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 3
+    },
+    {
+      "id": "cotton",
+      "name": "Cotton",
+      "category": "primary",
+      "facilityId": "field",
+      "facilityName": "Field",
+      "baseTimeSec": 1800,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/plants/cotton.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 4
+    },
+    {
+      "id": "strawberry",
+      "name": "Strawberry",
+      "category": "primary",
+      "facilityId": "field",
+      "facilityName": "Field",
+      "baseTimeSec": 3600,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/plants/strawberry.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 5
+    },
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "category": "primary",
+      "facilityId": "field",
+      "facilityName": "Field",
+      "baseTimeSec": 7200,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/plants/tomato.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 6
+    },
+    {
+      "id": "pine",
+      "name": "Pine",
+      "category": "primary",
+      "facilityId": "field",
+      "facilityName": "Field",
+      "baseTimeSec": 10800,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/plants/pine_tree.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 7
+    },
+    {
+      "id": "potato",
+      "name": "Potato",
+      "category": "primary",
+      "facilityId": "field",
+      "facilityName": "Field",
+      "baseTimeSec": 14400,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/plants/potato.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 8
+    },
+    {
+      "id": "cocoa",
+      "name": "Cocoa",
+      "category": "primary",
+      "facilityId": "field",
+      "facilityName": "Field",
+      "baseTimeSec": 28800,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/plants/cacao.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 9
+    },
+    {
+      "id": "rubber_tree",
+      "name": "Rubber Tree",
+      "category": "primary",
+      "facilityId": "field",
+      "facilityName": "Field",
+      "baseTimeSec": 43200,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/plants/rubber_tree.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 10
+    },
+    {
+      "id": "silk",
+      "name": "Silk",
+      "category": "primary",
+      "facilityId": "field",
+      "facilityName": "Field",
+      "baseTimeSec": 54000,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/plants/silk.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 11
+    },
+    {
+      "id": "pepper",
+      "name": "Pepper",
+      "category": "primary",
+      "facilityId": "field",
+      "facilityName": "Field",
+      "baseTimeSec": 18000,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/plants/pepper.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 12
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "category": "primary",
+      "facilityId": "field",
+      "facilityName": "Field",
+      "baseTimeSec": 9900,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/plants/mint.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 13
+    },
+    {
+      "id": "cork_oak",
+      "name": "Cork Oak",
+      "category": "primary",
+      "facilityId": "field",
+      "facilityName": "Field",
+      "baseTimeSec": 36000,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/plants/cork_oak.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 14
+    },
+    {
+      "id": "peach",
+      "name": "Peach",
+      "category": "primary",
+      "facilityId": "fruits_isle",
+      "facilityName": "Fruits Isle",
+      "baseTimeSec": 14400,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "high",
+      "image": "images/isle/peach.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 15
+    },
+    {
+      "id": "watermelon",
+      "name": "Watermelon",
+      "category": "primary",
+      "facilityId": "fruits_isle",
+      "facilityName": "Fruits Isle",
+      "baseTimeSec": 14400,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "average",
+      "image": "images/isle/watermelon.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 16
+    },
+    {
+      "id": "plum",
+      "name": "Plum",
+      "category": "primary",
+      "facilityId": "fruits_isle",
+      "facilityName": "Fruits Isle",
+      "baseTimeSec": 14400,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "low",
+      "image": "images/isle/plum.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 17
+    },
+    {
+      "id": "grape",
+      "name": "Grape",
+      "category": "primary",
+      "facilityId": "olivia_isle",
+      "facilityName": "Olivia Isle",
+      "baseTimeSec": 25200,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "high",
+      "image": "images/isle/grapes.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 18
+    },
+    {
+      "id": "olives",
+      "name": "Olives",
+      "category": "primary",
+      "facilityId": "olivia_isle",
+      "facilityName": "Olivia Isle",
+      "baseTimeSec": 25200,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "average",
+      "image": "images/isle/olives.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 19
+    },
+    {
+      "id": "key_lime",
+      "name": "Key Lime",
+      "category": "primary",
+      "facilityId": "olivia_isle",
+      "facilityName": "Olivia Isle",
+      "baseTimeSec": 25200,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "low",
+      "image": "images/isle/key_lime.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 20
+    },
+    {
+      "id": "banana",
+      "name": "Banana",
+      "category": "primary",
+      "facilityId": "tropica_isle",
+      "facilityName": "Tropica Isle",
+      "baseTimeSec": 32400,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "high",
+      "image": "images/isle/banana.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 21
+    },
+    {
+      "id": "coconut",
+      "name": "Coconut",
+      "category": "primary",
+      "facilityId": "tropica_isle",
+      "facilityName": "Tropica Isle",
+      "baseTimeSec": 32400,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "average",
+      "image": "images/isle/coconut.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 22
+    },
+    {
+      "id": "pineapple",
+      "name": "Pineapple",
+      "category": "primary",
+      "facilityId": "tropica_isle",
+      "facilityName": "Tropica Isle",
+      "baseTimeSec": 32400,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "low",
+      "image": "images/isle/pineapple.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 23
+    },
+    {
+      "id": "fish",
+      "name": "Fish",
+      "category": "primary",
+      "facilityId": "fisherman_s_isle",
+      "facilityName": "Fisherman's Isle",
+      "baseTimeSec": 28800,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "high",
+      "image": "images/isle/fish.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 24
+    },
+    {
+      "id": "shrimp",
+      "name": "Shrimp",
+      "category": "primary",
+      "facilityId": "fisherman_s_isle",
+      "facilityName": "Fisherman's Isle",
+      "baseTimeSec": 28800,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "average",
+      "image": "images/isle/shrimp.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 25
+    },
+    {
+      "id": "lobster",
+      "name": "Lobster",
+      "category": "primary",
+      "facilityId": "fisherman_s_isle",
+      "facilityName": "Fisherman's Isle",
+      "baseTimeSec": 28800,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "low",
+      "image": "images/isle/lobster.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 26
+    },
+    {
+      "id": "avocado",
+      "name": "Avocado",
+      "category": "primary",
+      "facilityId": "bonita_isle",
+      "facilityName": "Bonita Isle",
+      "baseTimeSec": 36000,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "high",
+      "image": "images/isle/avocado.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 27
+    },
+    {
+      "id": "mango",
+      "name": "Mango",
+      "category": "primary",
+      "facilityId": "bonita_isle",
+      "facilityName": "Bonita Isle",
+      "baseTimeSec": 36000,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "average",
+      "image": "images/isle/mango.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 28
+    },
+    {
+      "id": "aloe",
+      "name": "Aloe",
+      "category": "primary",
+      "facilityId": "bonita_isle",
+      "facilityName": "Bonita Isle",
+      "baseTimeSec": 36000,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "low",
+      "image": "images/isle/aloe.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 29
+    },
+    {
+      "id": "bronze_ingot",
+      "name": "Bronze Ingot",
+      "category": "secondary",
+      "facilityId": "foundry",
+      "facilityName": "Foundry",
+      "baseTimeSec": 3600,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/ingots_foundry/bronze_ingot.png",
+      "ingredients": [
+        {
+          "productId": "bronze_ore",
+          "qty": 5
+        }
+      ],
+      "custom": false,
+      "order": 30
+    },
+    {
+      "id": "silver_ingot",
+      "name": "Silver Ingot",
+      "category": "secondary",
+      "facilityId": "foundry",
+      "facilityName": "Foundry",
+      "baseTimeSec": 7200,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/ingots_foundry/silver_ingot.png",
+      "ingredients": [
+        {
+          "productId": "silver_ore",
+          "qty": 5
+        }
+      ],
+      "custom": false,
+      "order": 31
+    },
+    {
+      "id": "gold_ingot",
+      "name": "Gold Ingot",
+      "category": "secondary",
+      "facilityId": "foundry",
+      "facilityName": "Foundry",
+      "baseTimeSec": 10800,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/ingots_foundry/gold_ingot.png",
+      "ingredients": [
+        {
+          "productId": "gold_ore",
+          "qty": 5
+        }
+      ],
+      "custom": false,
+      "order": 32
+    },
+    {
+      "id": "platinum_ingot",
+      "name": "Platinum Ingot",
+      "category": "secondary",
+      "facilityId": "foundry",
+      "facilityName": "Foundry",
+      "baseTimeSec": 14400,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/ingots_foundry/platinum_ingot.png",
+      "ingredients": [
+        {
+          "productId": "platinum_ore",
+          "qty": 5
+        }
+      ],
+      "custom": false,
+      "order": 33
+    },
+    {
+      "id": "milk",
+      "name": "Milk",
+      "category": "primary",
+      "facilityId": "cow_shed",
+      "facilityName": "Cow Shed",
+      "baseTimeSec": 1200,
+      "yieldQty": 1,
+      "herdSize": 18,
+      "variable": false,
+      "chance": "",
+      "image": "images/animal_products/milk.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 34
+    },
+    {
+      "id": "egg",
+      "name": "Egg",
+      "category": "primary",
+      "facilityId": "chicken_coop",
+      "facilityName": "Chicken Coop",
+      "baseTimeSec": 3600,
+      "yieldQty": 1,
+      "herdSize": 18,
+      "variable": false,
+      "chance": "",
+      "image": "images/animal_products/egg.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 35
+    },
+    {
+      "id": "wool",
+      "name": "Wool",
+      "category": "primary",
+      "facilityId": "sheep_farm",
+      "facilityName": "Sheep Farm",
+      "baseTimeSec": 14400,
+      "yieldQty": 1,
+      "herdSize": 12,
+      "variable": false,
+      "chance": "",
+      "image": "images/animal_products/wool.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 36
+    },
+    {
+      "id": "honey",
+      "name": "Honey",
+      "category": "primary",
+      "facilityId": "apiary",
+      "facilityName": "Apiary",
+      "baseTimeSec": 21600,
+      "yieldQty": 1,
+      "herdSize": 12,
+      "variable": false,
+      "chance": "",
+      "image": "images/animal_products/honeycomb.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 37
+    },
+    {
+      "id": "bacon",
+      "name": "Bacon",
+      "category": "primary",
+      "facilityId": "pig_farm",
+      "facilityName": "Pig Farm",
+      "baseTimeSec": 25200,
+      "yieldQty": 1,
+      "herdSize": 12,
+      "variable": false,
+      "chance": "",
+      "image": "images/animal_products/bacon.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 38
+    },
+    {
+      "id": "white_feather",
+      "name": "White Feather",
+      "category": "primary",
+      "facilityId": "duck_feeder",
+      "facilityName": "Duck Feeder",
+      "baseTimeSec": 0,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": true,
+      "chance": "",
+      "image": "images/animal_products/white_feather.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 39
+    },
+    {
+      "id": "blue_feather",
+      "name": "Blue Feather",
+      "category": "primary",
+      "facilityId": "duck_feeder",
+      "facilityName": "Duck Feeder",
+      "baseTimeSec": 0,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": true,
+      "chance": "",
+      "image": "images/animal_products/blue_feather.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 40
+    },
+    {
+      "id": "cow_feed",
+      "name": "Cow Feed",
+      "category": "secondary",
+      "facilityId": "feed_mill",
+      "facilityName": "Feed Mill",
+      "baseTimeSec": 240,
+      "yieldQty": 3,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/feed_mill/cow_feed.png",
+      "ingredients": [
+        {
+          "productId": "wheat",
+          "qty": 2
+        },
+        {
+          "productId": "corn",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 41
+    },
+    {
+      "id": "chicken_feed",
+      "name": "Chicken Feed",
+      "category": "secondary",
+      "facilityId": "feed_mill",
+      "facilityName": "Feed Mill",
+      "baseTimeSec": 480,
+      "yieldQty": 3,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/feed_mill/chicken_feed.png",
+      "ingredients": [
+        {
+          "productId": "wheat",
+          "qty": 2
+        },
+        {
+          "productId": "carrot",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 42
+    },
+    {
+      "id": "sheep_feed",
+      "name": "Sheep Feed",
+      "category": "secondary",
+      "facilityId": "feed_mill",
+      "facilityName": "Feed Mill",
+      "baseTimeSec": 960,
+      "yieldQty": 3,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/feed_mill/sheep_feed.png",
+      "ingredients": [
+        {
+          "productId": "corn",
+          "qty": 2
+        },
+        {
+          "productId": "carrot",
+          "qty": 2
+        }
+      ],
+      "custom": false,
+      "order": 43
+    },
+    {
+      "id": "bee_feed",
+      "name": "Bee Feed",
+      "category": "secondary",
+      "facilityId": "feed_mill",
+      "facilityName": "Feed Mill",
+      "baseTimeSec": 1440,
+      "yieldQty": 3,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/feed_mill/bee_feed.png",
+      "ingredients": [
+        {
+          "productId": "wheat",
+          "qty": 3
+        },
+        {
+          "productId": "sugarcane",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 44
+    },
+    {
+      "id": "pig_feed",
+      "name": "Pig Feed",
+      "category": "secondary",
+      "facilityId": "feed_mill",
+      "facilityName": "Feed Mill",
+      "baseTimeSec": 1920,
+      "yieldQty": 3,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/feed_mill/pig_feed.png",
+      "ingredients": [
+        {
+          "productId": "wheat",
+          "qty": 2
+        },
+        {
+          "productId": "carrot",
+          "qty": 2
+        },
+        {
+          "productId": "corn",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 45
+    },
+    {
+      "id": "bread",
+      "name": "Bread",
+      "category": "secondary",
+      "facilityId": "bakery",
+      "facilityName": "Bakery",
+      "baseTimeSec": 300,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/bakery/bread.png",
+      "ingredients": [
+        {
+          "productId": "wheat",
+          "qty": 2
+        }
+      ],
+      "custom": false,
+      "order": 46
+    },
+    {
+      "id": "cookies",
+      "name": "Cookies",
+      "category": "secondary",
+      "facilityId": "bakery",
+      "facilityName": "Bakery",
+      "baseTimeSec": 900,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/bakery/cookies.png",
+      "ingredients": [
+        {
+          "productId": "wheat",
+          "qty": 2
+        },
+        {
+          "productId": "egg",
+          "qty": 2
+        }
+      ],
+      "custom": false,
+      "order": 47
+    },
+    {
+      "id": "bagel",
+      "name": "Bagel",
+      "category": "tertiary",
+      "facilityId": "bakery",
+      "facilityName": "Bakery",
+      "baseTimeSec": 1800,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/bakery/bagel.png",
+      "ingredients": [
+        {
+          "productId": "wheat",
+          "qty": 2
+        },
+        {
+          "productId": "egg",
+          "qty": 3
+        },
+        {
+          "productId": "sugar",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 48
+    },
+    {
+      "id": "pizza",
+      "name": "Pizza",
+      "category": "tertiary",
+      "facilityId": "bakery",
+      "facilityName": "Bakery",
+      "baseTimeSec": 7200,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/bakery/pizza.png",
+      "ingredients": [
+        {
+          "productId": "wheat",
+          "qty": 2
+        },
+        {
+          "productId": "tomato",
+          "qty": 2
+        },
+        {
+          "productId": "cheese",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 49
+    },
+    {
+      "id": "potato_bread",
+      "name": "Potato Bread",
+      "category": "secondary",
+      "facilityId": "bakery",
+      "facilityName": "Bakery",
+      "baseTimeSec": 3600,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/bakery/potato_bread.png",
+      "ingredients": [
+        {
+          "productId": "wheat",
+          "qty": 2
+        },
+        {
+          "productId": "potato",
+          "qty": 2
+        },
+        {
+          "productId": "egg",
+          "qty": 4
+        }
+      ],
+      "custom": false,
+      "order": 50
+    },
+    {
+      "id": "banana_bread",
+      "name": "Banana Bread",
+      "category": "tertiary",
+      "facilityId": "bakery",
+      "facilityName": "Bakery",
+      "baseTimeSec": 5400,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/bakery/banana_bread.png",
+      "ingredients": [
+        {
+          "productId": "wheat",
+          "qty": 2
+        },
+        {
+          "productId": "banana",
+          "qty": 3
+        },
+        {
+          "productId": "egg",
+          "qty": 2
+        },
+        {
+          "productId": "butter",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 51
+    },
+    {
+      "id": "cream",
+      "name": "Cream",
+      "category": "secondary",
+      "facilityId": "dairy",
+      "facilityName": "Dairy",
+      "baseTimeSec": 900,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/dairy_factory/cream.png",
+      "ingredients": [
+        {
+          "productId": "milk",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 52
+    },
+    {
+      "id": "cheese",
+      "name": "Cheese",
+      "category": "secondary",
+      "facilityId": "dairy",
+      "facilityName": "Dairy",
+      "baseTimeSec": 1800,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/dairy_factory/cheese.png",
+      "ingredients": [
+        {
+          "productId": "milk",
+          "qty": 2
+        }
+      ],
+      "custom": false,
+      "order": 53
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "category": "secondary",
+      "facilityId": "dairy",
+      "facilityName": "Dairy",
+      "baseTimeSec": 3600,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/dairy_factory/butter.png",
+      "ingredients": [
+        {
+          "productId": "milk",
+          "qty": 3
+        }
+      ],
+      "custom": false,
+      "order": 54
+    },
+    {
+      "id": "yogurt",
+      "name": "Yogurt",
+      "category": "secondary",
+      "facilityId": "dairy",
+      "facilityName": "Dairy",
+      "baseTimeSec": 5400,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/dairy_factory/yogurt.png",
+      "ingredients": [
+        {
+          "productId": "milk",
+          "qty": 4
+        }
+      ],
+      "custom": false,
+      "order": 55
+    },
+    {
+      "id": "peach_yogurt",
+      "name": "Peach Yogurt",
+      "category": "secondary",
+      "facilityId": "dairy",
+      "facilityName": "Dairy",
+      "baseTimeSec": 7200,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/dairy_factory/peach_yogurt.png",
+      "ingredients": [
+        {
+          "productId": "milk",
+          "qty": 2
+        },
+        {
+          "productId": "peach",
+          "qty": 2
+        }
+      ],
+      "custom": false,
+      "order": 56
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "category": "secondary",
+      "facilityId": "sugar",
+      "facilityName": "Sugar",
+      "baseTimeSec": 1200,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/sugar_factory/sugar.png",
+      "ingredients": [
+        {
+          "productId": "sugarcane",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 57
+    },
+    {
+      "id": "syrup",
+      "name": "Syrup",
+      "category": "secondary",
+      "facilityId": "sugar",
+      "facilityName": "Sugar",
+      "baseTimeSec": 2400,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/sugar_factory/syrup.png",
+      "ingredients": [
+        {
+          "productId": "sugarcane",
+          "qty": 2
+        }
+      ],
+      "custom": false,
+      "order": 58
+    },
+    {
+      "id": "caramel",
+      "name": "Caramel",
+      "category": "secondary",
+      "facilityId": "sugar",
+      "facilityName": "Sugar",
+      "baseTimeSec": 5400,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/sugar_factory/caramel.png",
+      "ingredients": [
+        {
+          "productId": "sugarcane",
+          "qty": 3
+        }
+      ],
+      "custom": false,
+      "order": 59
+    },
+    {
+      "id": "honey_caramel",
+      "name": "Honey Caramel",
+      "category": "secondary",
+      "facilityId": "sugar",
+      "facilityName": "Sugar",
+      "baseTimeSec": 9000,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/sugar_factory/honey_caramel.png",
+      "ingredients": [
+        {
+          "productId": "sugarcane",
+          "qty": 1
+        },
+        {
+          "productId": "honey",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 60
+    },
+    {
+      "id": "cotton_fabric",
+      "name": "Cotton Fabric",
+      "category": "secondary",
+      "facilityId": "textile",
+      "facilityName": "Textile",
+      "baseTimeSec": 1800,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/textile_factory/cotton_fabric.png",
+      "ingredients": [
+        {
+          "productId": "cotton",
+          "qty": 2
+        }
+      ],
+      "custom": false,
+      "order": 61
+    },
+    {
+      "id": "yarn",
+      "name": "Yarn",
+      "category": "secondary",
+      "facilityId": "textile",
+      "facilityName": "Textile",
+      "baseTimeSec": 2400,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/textile_factory/yarn.png",
+      "ingredients": [
+        {
+          "productId": "wool",
+          "qty": 2
+        }
+      ],
+      "custom": false,
+      "order": 62
+    },
+    {
+      "id": "silk_fabric",
+      "name": "Silk Fabric",
+      "category": "secondary",
+      "facilityId": "textile",
+      "facilityName": "Textile",
+      "baseTimeSec": 5400,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/textile_factory/silk_fabric.png",
+      "ingredients": [
+        {
+          "productId": "silk",
+          "qty": 2
+        }
+      ],
+      "custom": false,
+      "order": 63
+    },
+    {
+      "id": "nylon_thread",
+      "name": "Nylon Thread",
+      "category": "tertiary",
+      "facilityId": "textile",
+      "facilityName": "Textile",
+      "baseTimeSec": 7200,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/textile_factory/nylon_thread.png",
+      "ingredients": [
+        {
+          "productId": "rubber",
+          "qty": 3
+        }
+      ],
+      "custom": false,
+      "order": 64
+    },
+    {
+      "id": "shirt",
+      "name": "Shirt",
+      "category": "tertiary",
+      "facilityId": "tailor_shop",
+      "facilityName": "Tailor Shop",
+      "baseTimeSec": 3600,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/tailor_shop/shirt.png",
+      "ingredients": [
+        {
+          "productId": "cotton_fabric",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 65
+    },
+    {
+      "id": "sweater",
+      "name": "Sweater",
+      "category": "tertiary",
+      "facilityId": "tailor_shop",
+      "facilityName": "Tailor Shop",
+      "baseTimeSec": 5400,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/tailor_shop/sweater.png",
+      "ingredients": [
+        {
+          "productId": "yarn",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 66
+    },
+    {
+      "id": "coat",
+      "name": "Coat",
+      "category": "tertiary",
+      "facilityId": "tailor_shop",
+      "facilityName": "Tailor Shop",
+      "baseTimeSec": 7200,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/tailor_shop/coat.png",
+      "ingredients": [
+        {
+          "productId": "cotton_fabric",
+          "qty": 1
+        },
+        {
+          "productId": "yarn",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 67
+    },
+    {
+      "id": "hat",
+      "name": "Hat",
+      "category": "tertiary",
+      "facilityId": "tailor_shop",
+      "facilityName": "Tailor Shop",
+      "baseTimeSec": 9000,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/tailor_shop/hat.png",
+      "ingredients": [
+        {
+          "productId": "cotton_fabric",
+          "qty": 1
+        },
+        {
+          "productId": "silk_fabric",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 68
+    },
+    {
+      "id": "dress",
+      "name": "Dress",
+      "category": "tertiary",
+      "facilityId": "tailor_shop",
+      "facilityName": "Tailor Shop",
+      "baseTimeSec": 10800,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/tailor_shop/dress.png",
+      "ingredients": [
+        {
+          "productId": "yarn",
+          "qty": 1
+        },
+        {
+          "productId": "silk_fabric",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 69
+    },
+    {
+      "id": "suit",
+      "name": "Suit",
+      "category": "tertiary",
+      "facilityId": "tailor_shop",
+      "facilityName": "Tailor Shop",
+      "baseTimeSec": 14400,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/tailor_shop/suit.png",
+      "ingredients": [
+        {
+          "productId": "cotton_fabric",
+          "qty": 1
+        },
+        {
+          "productId": "yarn",
+          "qty": 1
+        },
+        {
+          "productId": "silk_fabric",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 70
+    },
+    {
+      "id": "tyrolean_hat",
+      "name": "Tyrolean Hat",
+      "category": "tertiary",
+      "facilityId": "tailor_shop",
+      "facilityName": "Tailor Shop",
+      "baseTimeSec": 9900,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/tailor_shop/tyrolean_hat.png",
+      "ingredients": [
+        {
+          "productId": "cotton_fabric",
+          "qty": 1
+        },
+        {
+          "productId": "silk_fabric",
+          "qty": 1
+        },
+        {
+          "productId": "blue_feather",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 71
+    },
+    {
+      "id": "popcorn",
+      "name": "Popcorn",
+      "category": "secondary",
+      "facilityId": "snack",
+      "facilityName": "Snack",
+      "baseTimeSec": 1800,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/fast_food_restaurant/popcorn.png",
+      "ingredients": [
+        {
+          "productId": "corn",
+          "qty": 2
+        }
+      ],
+      "custom": false,
+      "order": 72
+    },
+    {
+      "id": "corn_chips",
+      "name": "Corn Chips",
+      "category": "secondary",
+      "facilityId": "snack",
+      "facilityName": "Snack",
+      "baseTimeSec": 3600,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/fast_food_restaurant/corn_chips.png",
+      "ingredients": [
+        {
+          "productId": "corn",
+          "qty": 3
+        }
+      ],
+      "custom": false,
+      "order": 73
+    },
+    {
+      "id": "granola",
+      "name": "Granola",
+      "category": "secondary",
+      "facilityId": "snack",
+      "facilityName": "Snack",
+      "baseTimeSec": 2400,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/fast_food_restaurant/granola.png",
+      "ingredients": [
+        {
+          "productId": "wheat",
+          "qty": 2
+        },
+        {
+          "productId": "strawberry",
+          "qty": 2
+        }
+      ],
+      "custom": false,
+      "order": 74
+    },
+    {
+      "id": "potato_chips",
+      "name": "Potato Chips",
+      "category": "secondary",
+      "facilityId": "snack",
+      "facilityName": "Snack",
+      "baseTimeSec": 7200,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/fast_food_restaurant/potato_chips.png",
+      "ingredients": [
+        {
+          "productId": "potato",
+          "qty": 2
+        }
+      ],
+      "custom": false,
+      "order": 75
+    },
+    {
+      "id": "canape",
+      "name": "Canape",
+      "category": "tertiary",
+      "facilityId": "snack",
+      "facilityName": "Snack",
+      "baseTimeSec": 900,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/fast_food_restaurant/canape.png",
+      "ingredients": [
+        {
+          "productId": "grape",
+          "qty": 2
+        },
+        {
+          "productId": "olives",
+          "qty": 2
+        },
+        {
+          "productId": "cheese",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 76
+    },
+    {
+      "id": "glazed_bacon",
+      "name": "Glazed Bacon",
+      "category": "tertiary",
+      "facilityId": "snack",
+      "facilityName": "Snack",
+      "baseTimeSec": 4800,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/fast_food_restaurant/glazed_bacon.png",
+      "ingredients": [
+        {
+          "productId": "bacon",
+          "qty": 2
+        },
+        {
+          "productId": "syrup",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 77
+    },
+    {
+      "id": "milkshake",
+      "name": "Milkshake",
+      "category": "secondary",
+      "facilityId": "fast_food",
+      "facilityName": "Fast Food",
+      "baseTimeSec": 855,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/snack_factory/milkshake.png",
+      "ingredients": [
+        {
+          "productId": "milk",
+          "qty": 2
+        },
+        {
+          "productId": "strawberry",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 78
+    },
+    {
+      "id": "cheese_burger",
+      "name": "Cheese Burger",
+      "category": "tertiary",
+      "facilityId": "fast_food",
+      "facilityName": "Fast Food",
+      "baseTimeSec": 1710,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/snack_factory/cheeseburger.png",
+      "ingredients": [
+        {
+          "productId": "tomato",
+          "qty": 1
+        },
+        {
+          "productId": "bread",
+          "qty": 2
+        },
+        {
+          "productId": "cheese",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 79
+    },
+    {
+      "id": "sandwich",
+      "name": "Sandwich",
+      "category": "tertiary",
+      "facilityId": "fast_food",
+      "facilityName": "Fast Food",
+      "baseTimeSec": 2280,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/snack_factory/sandwich.png",
+      "ingredients": [
+        {
+          "productId": "strawberry",
+          "qty": 2
+        },
+        {
+          "productId": "bread",
+          "qty": 1
+        },
+        {
+          "productId": "butter",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 80
+    },
+    {
+      "id": "french_fries",
+      "name": "French Fries",
+      "category": "tertiary",
+      "facilityId": "fast_food",
+      "facilityName": "Fast Food",
+      "baseTimeSec": 3420,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/snack_factory/french_fries.png",
+      "ingredients": [
+        {
+          "productId": "potato",
+          "qty": 2
+        },
+        {
+          "productId": "tomato",
+          "qty": 2
+        },
+        {
+          "productId": "cream",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 81
+    },
+    {
+      "id": "baked_potato",
+      "name": "Baked Potato",
+      "category": "tertiary",
+      "facilityId": "fast_food",
+      "facilityName": "Fast Food",
+      "baseTimeSec": 2850,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/snack_factory/baked_potato.png",
+      "ingredients": [
+        {
+          "productId": "potato",
+          "qty": 2
+        },
+        {
+          "productId": "bacon",
+          "qty": 1
+        },
+        {
+          "productId": "cheese",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 82
+    },
+    {
+      "id": "fish_burger",
+      "name": "Fish Burger",
+      "category": "tertiary",
+      "facilityId": "fast_food",
+      "facilityName": "Fast Food",
+      "baseTimeSec": 2565,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/snack_factory/fish_burger.png",
+      "ingredients": [
+        {
+          "productId": "pepper",
+          "qty": 1
+        },
+        {
+          "productId": "fish",
+          "qty": 2
+        },
+        {
+          "productId": "bread",
+          "qty": 2
+        }
+      ],
+      "custom": false,
+      "order": 83
+    },
+    {
+      "id": "paper",
+      "name": "Paper",
+      "category": "secondary",
+      "facilityId": "paper",
+      "facilityName": "Paper",
+      "baseTimeSec": 5100,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/paper_factory/paper.png",
+      "ingredients": [
+        {
+          "productId": "pine",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 84
+    },
+    {
+      "id": "paper_towel",
+      "name": "Paper Towel",
+      "category": "secondary",
+      "facilityId": "paper",
+      "facilityName": "Paper",
+      "baseTimeSec": 8520,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/paper_factory/paper_towel.png",
+      "ingredients": [
+        {
+          "productId": "pine",
+          "qty": 2
+        }
+      ],
+      "custom": false,
+      "order": 85
+    },
+    {
+      "id": "wallpaper",
+      "name": "Wallpaper",
+      "category": "tertiary",
+      "facilityId": "paper",
+      "facilityName": "Paper",
+      "baseTimeSec": 10260,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/paper_factory/wallpaper.png",
+      "ingredients": [
+        {
+          "productId": "pine",
+          "qty": 2
+        },
+        {
+          "productId": "rubber",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 86
+    },
+    {
+      "id": "book",
+      "name": "Book",
+      "category": "tertiary",
+      "facilityId": "paper",
+      "facilityName": "Paper",
+      "baseTimeSec": 11940,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/paper_factory/book.png",
+      "ingredients": [
+        {
+          "productId": "paper",
+          "qty": 4
+        },
+        {
+          "productId": "cotton_fabric",
+          "qty": 1
+        },
+        {
+          "productId": "glue",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 87
+    },
+    {
+      "id": "ice_cream_cone",
+      "name": "Ice Cream Cone",
+      "category": "tertiary",
+      "facilityId": "ice_cream",
+      "facilityName": "Ice Cream",
+      "baseTimeSec": 1710,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/ice_cream_factory/ice_cream_cone.png",
+      "ingredients": [
+        {
+          "productId": "milk",
+          "qty": 1
+        },
+        {
+          "productId": "cream",
+          "qty": 1
+        },
+        {
+          "productId": "sugar",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 88
+    },
+    {
+      "id": "popsicle",
+      "name": "Popsicle",
+      "category": "tertiary",
+      "facilityId": "ice_cream",
+      "facilityName": "Ice Cream",
+      "baseTimeSec": 5100,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/ice_cream_factory/popsicle.png",
+      "ingredients": [
+        {
+          "productId": "strawberry",
+          "qty": 2
+        },
+        {
+          "productId": "sugar",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 89
+    },
+    {
+      "id": "frozen_yogurt",
+      "name": "Frozen Yogurt",
+      "category": "tertiary",
+      "facilityId": "ice_cream",
+      "facilityName": "Ice Cream",
+      "baseTimeSec": 10260,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/ice_cream_factory/frozen_yogurt.png",
+      "ingredients": [
+        {
+          "productId": "cream",
+          "qty": 1
+        },
+        {
+          "productId": "yogurt",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 90
+    },
+    {
+      "id": "ice_cream_bar",
+      "name": "Ice Cream Bar",
+      "category": "tertiary",
+      "facilityId": "ice_cream",
+      "facilityName": "Ice Cream",
+      "baseTimeSec": 13680,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/ice_cream_factory/ice_cream_bar.png",
+      "ingredients": [
+        {
+          "productId": "pine",
+          "qty": 1
+        },
+        {
+          "productId": "cocoa",
+          "qty": 1
+        },
+        {
+          "productId": "syrup",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 91
+    },
+    {
+      "id": "mint_chocolate_ice_cream",
+      "name": "Mint Chocolate Ice Cream",
+      "category": "quaternary",
+      "facilityId": "ice_cream",
+      "facilityName": "Ice Cream",
+      "baseTimeSec": 3420,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/ice_cream_factory/mint_chocolate_ice_cream.png",
+      "ingredients": [
+        {
+          "productId": "mint",
+          "qty": 2
+        },
+        {
+          "productId": "milk",
+          "qty": 1
+        },
+        {
+          "productId": "chocolate",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 92
+    },
+    {
+      "id": "pineapple_sorbet",
+      "name": "Pineapple Sorbet",
+      "category": "tertiary",
+      "facilityId": "ice_cream",
+      "facilityName": "Ice Cream",
+      "baseTimeSec": 8520,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/ice_cream_factory/pineapple_sorbet.png",
+      "ingredients": [
+        {
+          "productId": "pineapple",
+          "qty": 2
+        },
+        {
+          "productId": "syrup",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 93
+    },
+    {
+      "id": "muffin",
+      "name": "Muffin",
+      "category": "tertiary",
+      "facilityId": "pastry",
+      "facilityName": "Pastry",
+      "baseTimeSec": 1710,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/pastry_factory/muffin.png",
+      "ingredients": [
+        {
+          "productId": "wheat",
+          "qty": 3
+        },
+        {
+          "productId": "egg",
+          "qty": 4
+        },
+        {
+          "productId": "sugar",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 94
+    },
+    {
+      "id": "brownie",
+      "name": "Brownie",
+      "category": "tertiary",
+      "facilityId": "pastry",
+      "facilityName": "Pastry",
+      "baseTimeSec": 2280,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/pastry_factory/brownie.png",
+      "ingredients": [
+        {
+          "productId": "cocoa",
+          "qty": 2
+        },
+        {
+          "productId": "butter",
+          "qty": 1
+        },
+        {
+          "productId": "syrup",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 95
+    },
+    {
+      "id": "cupcake",
+      "name": "Cupcake",
+      "category": "tertiary",
+      "facilityId": "pastry",
+      "facilityName": "Pastry",
+      "baseTimeSec": 3420,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/pastry_factory/cupcake.png",
+      "ingredients": [
+        {
+          "productId": "egg",
+          "qty": 5
+        },
+        {
+          "productId": "cream",
+          "qty": 1
+        },
+        {
+          "productId": "sugar",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 96
+    },
+    {
+      "id": "donut",
+      "name": "Donut",
+      "category": "quaternary",
+      "facilityId": "pastry",
+      "facilityName": "Pastry",
+      "baseTimeSec": 5100,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/pastry_factory/donut.png",
+      "ingredients": [
+        {
+          "productId": "cocoa",
+          "qty": 1
+        },
+        {
+          "productId": "caramel",
+          "qty": 1
+        },
+        {
+          "productId": "bagel",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 97
+    },
+    {
+      "id": "cheese_cake",
+      "name": "Cheese Cake",
+      "category": "tertiary",
+      "facilityId": "pastry",
+      "facilityName": "Pastry",
+      "baseTimeSec": 10260,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/pastry_factory/cheesecake.png",
+      "ingredients": [
+        {
+          "productId": "strawberry",
+          "qty": 2
+        },
+        {
+          "productId": "cookies",
+          "qty": 1
+        },
+        {
+          "productId": "cheese",
+          "qty": 1
+        },
+        {
+          "productId": "syrup",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 98
+    },
+    {
+      "id": "honey_ginger_bread",
+      "name": "Honey Ginger Bread",
+      "category": "secondary",
+      "facilityId": "pastry",
+      "facilityName": "Pastry",
+      "baseTimeSec": 3420,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/pastry_factory/honey_gingerbread.png",
+      "ingredients": [
+        {
+          "productId": "wheat",
+          "qty": 3
+        },
+        {
+          "productId": "egg",
+          "qty": 1
+        },
+        {
+          "productId": "honey",
+          "qty": 2
+        }
+      ],
+      "custom": false,
+      "order": 99
+    },
+    {
+      "id": "key_lime_pie",
+      "name": "Key Lime Pie",
+      "category": "tertiary",
+      "facilityId": "pastry",
+      "facilityName": "Pastry",
+      "baseTimeSec": 6840,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/pastry_factory/key_lime_pie.png",
+      "ingredients": [
+        {
+          "productId": "wheat",
+          "qty": 3
+        },
+        {
+          "productId": "key_lime",
+          "qty": 2
+        },
+        {
+          "productId": "cream",
+          "qty": 1
+        },
+        {
+          "productId": "sugar",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 100
+    },
+    {
+      "id": "coconut_macaroon",
+      "name": "Coconut Macaroon",
+      "category": "tertiary",
+      "facilityId": "pastry",
+      "facilityName": "Pastry",
+      "baseTimeSec": 5100,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/pastry_factory/coconut_macaroon.png",
+      "ingredients": [
+        {
+          "productId": "coconut",
+          "qty": 2
+        },
+        {
+          "productId": "egg",
+          "qty": 2
+        },
+        {
+          "productId": "sugar",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 101
+    },
+    {
+      "id": "strawberry_jam",
+      "name": "Strawberry Jam",
+      "category": "secondary",
+      "facilityId": "jam",
+      "facilityName": "Jam",
+      "baseTimeSec": 5100,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/jam_factory/strawberry_jam.png",
+      "ingredients": [
+        {
+          "productId": "strawberry",
+          "qty": 3
+        }
+      ],
+      "custom": false,
+      "order": 102
+    },
+    {
+      "id": "peach_marmalade",
+      "name": "Peach Marmalade",
+      "category": "secondary",
+      "facilityId": "jam",
+      "facilityName": "Jam",
+      "baseTimeSec": 8520,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/jam_factory/peach_marmalade.png",
+      "ingredients": [
+        {
+          "productId": "peach",
+          "qty": 3
+        }
+      ],
+      "custom": false,
+      "order": 103
+    },
+    {
+      "id": "watermelon_jam",
+      "name": "Watermelon Jam",
+      "category": "secondary",
+      "facilityId": "jam",
+      "facilityName": "Jam",
+      "baseTimeSec": 10260,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/jam_factory/watermelon_jam.png",
+      "ingredients": [
+        {
+          "productId": "watermelon",
+          "qty": 3
+        }
+      ],
+      "custom": false,
+      "order": 104
+    },
+    {
+      "id": "plum_jam",
+      "name": "Plum Jam",
+      "category": "secondary",
+      "facilityId": "jam",
+      "facilityName": "Jam",
+      "baseTimeSec": 13680,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/jam_factory/plum_jam.png",
+      "ingredients": [
+        {
+          "productId": "plum",
+          "qty": 3
+        }
+      ],
+      "custom": false,
+      "order": 105
+    },
+    {
+      "id": "grape_jelly",
+      "name": "Grape Jelly",
+      "category": "secondary",
+      "facilityId": "jam",
+      "facilityName": "Jam",
+      "baseTimeSec": 11940,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/jam_factory/grape_jelly.png",
+      "ingredients": [
+        {
+          "productId": "grape",
+          "qty": 3
+        }
+      ],
+      "custom": false,
+      "order": 106
+    },
+    {
+      "id": "rubber",
+      "name": "Rubber",
+      "category": "secondary",
+      "facilityId": "rubber",
+      "facilityName": "Rubber",
+      "baseTimeSec": 3420,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/rubber_factory/rubber.png",
+      "ingredients": [
+        {
+          "productId": "rubber_tree",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 107
+    },
+    {
+      "id": "plastic",
+      "name": "Plastic",
+      "category": "secondary",
+      "facilityId": "rubber",
+      "facilityName": "Rubber",
+      "baseTimeSec": 5100,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/rubber_factory/plastic.png",
+      "ingredients": [
+        {
+          "productId": "rubber_tree",
+          "qty": 2
+        }
+      ],
+      "custom": false,
+      "order": 108
+    },
+    {
+      "id": "glue",
+      "name": "Glue",
+      "category": "secondary",
+      "facilityId": "rubber",
+      "facilityName": "Rubber",
+      "baseTimeSec": 6840,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/rubber_factory/glue.png",
+      "ingredients": [
+        {
+          "productId": "rubber_tree",
+          "qty": 3
+        }
+      ],
+      "custom": false,
+      "order": 109
+    },
+    {
+      "id": "dumbbell",
+      "name": "Dumbbell",
+      "category": "tertiary",
+      "facilityId": "rubber",
+      "facilityName": "Rubber",
+      "baseTimeSec": 10260,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/rubber_factory/dumbbell.png",
+      "ingredients": [
+        {
+          "productId": "bronze_ore",
+          "qty": 2
+        },
+        {
+          "productId": "rubber",
+          "qty": 2
+        }
+      ],
+      "custom": false,
+      "order": 110
+    },
+    {
+      "id": "dough",
+      "name": "Dough",
+      "category": "secondary",
+      "facilityId": "food_processing",
+      "facilityName": "Food Processing",
+      "baseTimeSec": 1710,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/food_processing_plant/dough.png",
+      "ingredients": [
+        {
+          "productId": "wheat",
+          "qty": 3
+        }
+      ],
+      "custom": false,
+      "order": 111
+    },
+    {
+      "id": "frozen_vegetables",
+      "name": "Frozen Vegetables",
+      "category": "secondary",
+      "facilityId": "food_processing",
+      "facilityName": "Food Processing",
+      "baseTimeSec": 5100,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/food_processing_plant/frozen_vegetables.png",
+      "ingredients": [
+        {
+          "productId": "corn",
+          "qty": 1
+        },
+        {
+          "productId": "carrot",
+          "qty": 1
+        },
+        {
+          "productId": "tomato",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 112
+    },
+    {
+      "id": "dumplings",
+      "name": "Dumplings",
+      "category": "tertiary",
+      "facilityId": "food_processing",
+      "facilityName": "Food Processing",
+      "baseTimeSec": 11940,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/food_processing_plant/dumplings.png",
+      "ingredients": [
+        {
+          "productId": "bacon",
+          "qty": 2
+        },
+        {
+          "productId": "dough",
+          "qty": 2
+        }
+      ],
+      "custom": false,
+      "order": 113
+    },
+    {
+      "id": "plastic_bottle",
+      "name": "Plastic Bottle",
+      "category": "tertiary",
+      "facilityId": "plastic",
+      "facilityName": "Plastic",
+      "baseTimeSec": 5100,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/plastics_factory/plastic_bottle.png",
+      "ingredients": [
+        {
+          "productId": "plastic",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 114
+    },
+    {
+      "id": "toys",
+      "name": "Toys",
+      "category": "tertiary",
+      "facilityId": "plastic",
+      "facilityName": "Plastic",
+      "baseTimeSec": 2565,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/plastics_factory/toys.png",
+      "ingredients": [
+        {
+          "productId": "rubber",
+          "qty": 1
+        },
+        {
+          "productId": "plastic",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 115
+    },
+    {
+      "id": "ball",
+      "name": "Ball",
+      "category": "tertiary",
+      "facilityId": "plastic",
+      "facilityName": "Plastic",
+      "baseTimeSec": 6840,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/plastics_factory/ball.png",
+      "ingredients": [
+        {
+          "productId": "plastic",
+          "qty": 1
+        },
+        {
+          "productId": "glue",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 116
+    },
+    {
+      "id": "inflatable_boat",
+      "name": "Inflatable Boat",
+      "category": "tertiary",
+      "facilityId": "plastic",
+      "facilityName": "Plastic",
+      "baseTimeSec": 8520,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/plastics_factory/inflatable_boat.png",
+      "ingredients": [
+        {
+          "productId": "rubber",
+          "qty": 2
+        },
+        {
+          "productId": "glue",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 117
+    },
+    {
+      "id": "shuttlecock",
+      "name": "Shuttlecock",
+      "category": "tertiary",
+      "facilityId": "plastic",
+      "facilityName": "Plastic",
+      "baseTimeSec": 2280,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/plastics_factory/shuttlecock.png",
+      "ingredients": [
+        {
+          "productId": "white_feather",
+          "qty": 2
+        },
+        {
+          "productId": "plastic",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 118
+    },
+    {
+      "id": "scrub_brush",
+      "name": "Scrub Brush",
+      "category": "quaternary",
+      "facilityId": "household_goods",
+      "facilityName": "Household Goods",
+      "baseTimeSec": 6840,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/household_goods_factory/scrub_brush.png",
+      "ingredients": [
+        {
+          "productId": "sugarcane",
+          "qty": 3
+        },
+        {
+          "productId": "nylon_thread",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 119
+    },
+    {
+      "id": "soap_dispenser",
+      "name": "Soap Dispenser",
+      "category": "quaternary",
+      "facilityId": "household_goods",
+      "facilityName": "Household Goods",
+      "baseTimeSec": 7980,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/household_goods_factory/soap_dispenser.png",
+      "ingredients": [
+        {
+          "productId": "cork_oak",
+          "qty": 1
+        },
+        {
+          "productId": "plastic_bottle",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 120
+    },
+    {
+      "id": "clothesline_and_clothespins",
+      "name": "Clothesline & Clothespins",
+      "category": "quaternary",
+      "facilityId": "household_goods",
+      "facilityName": "Household Goods",
+      "baseTimeSec": 9660,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/household_goods_factory/clothesline_and_clothespins.png",
+      "ingredients": [
+        {
+          "productId": "sugarcane",
+          "qty": 5
+        },
+        {
+          "productId": "nylon_thread",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 121
+    },
+    {
+      "id": "plunger",
+      "name": "Plunger",
+      "category": "tertiary",
+      "facilityId": "household_goods",
+      "facilityName": "Household Goods",
+      "baseTimeSec": 10800,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/household_goods_factory/plunger.png",
+      "ingredients": [
+        {
+          "productId": "pine",
+          "qty": 1
+        },
+        {
+          "productId": "rubber",
+          "qty": 2
+        }
+      ],
+      "custom": false,
+      "order": 122
+    },
+    {
+      "id": "feather_duster",
+      "name": "Feather Duster",
+      "category": "secondary",
+      "facilityId": "household_goods",
+      "facilityName": "Household Goods",
+      "baseTimeSec": 11940,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/household_goods_factory/feather_duster.png",
+      "ingredients": [
+        {
+          "productId": "sugarcane",
+          "qty": 1
+        },
+        {
+          "productId": "blue_feather",
+          "qty": 3
+        }
+      ],
+      "custom": false,
+      "order": 123
+    },
+    {
+      "id": "jelly_beans",
+      "name": "Jelly Beans",
+      "category": "tertiary",
+      "facilityId": "candy",
+      "facilityName": "Candy",
+      "baseTimeSec": 6840,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/candy_factory/jelly_beans.png",
+      "ingredients": [
+        {
+          "productId": "strawberry",
+          "qty": 3
+        },
+        {
+          "productId": "syrup",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 124
+    },
+    {
+      "id": "toffee",
+      "name": "Toffee",
+      "category": "tertiary",
+      "facilityId": "candy",
+      "facilityName": "Candy",
+      "baseTimeSec": 10260,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/candy_factory/toffee.png",
+      "ingredients": [
+        {
+          "productId": "caramel",
+          "qty": 1
+        },
+        {
+          "productId": "butter",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 125
+    },
+    {
+      "id": "candy_cane",
+      "name": "Candy Cane",
+      "category": "tertiary",
+      "facilityId": "candy",
+      "facilityName": "Candy",
+      "baseTimeSec": 13680,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/candy_factory/candy_cane.png",
+      "ingredients": [
+        {
+          "productId": "caramel",
+          "qty": 1
+        },
+        {
+          "productId": "cheese",
+          "qty": 1
+        },
+        {
+          "productId": "paper",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 126
+    },
+    {
+      "id": "chocolate",
+      "name": "Chocolate",
+      "category": "tertiary",
+      "facilityId": "candy",
+      "facilityName": "Candy",
+      "baseTimeSec": 8520,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/candy_factory/chocolate.png",
+      "ingredients": [
+        {
+          "productId": "cocoa",
+          "qty": 3
+        },
+        {
+          "productId": "cream",
+          "qty": 1
+        },
+        {
+          "productId": "sugar",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 127
+    },
+    {
+      "id": "lollipop",
+      "name": "Lollipop",
+      "category": "tertiary",
+      "facilityId": "candy",
+      "facilityName": "Candy",
+      "baseTimeSec": 17100,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/candy_factory/lollipop.png",
+      "ingredients": [
+        {
+          "productId": "strawberry",
+          "qty": 2
+        },
+        {
+          "productId": "pine",
+          "qty": 2
+        },
+        {
+          "productId": "syrup",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 128
+    },
+    {
+      "id": "honey_marshmallow",
+      "name": "Honey Marshmallow",
+      "category": "tertiary",
+      "facilityId": "candy",
+      "facilityName": "Candy",
+      "baseTimeSec": 15360,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/candy_factory/honey_marshmallow.png",
+      "ingredients": [
+        {
+          "productId": "egg",
+          "qty": 2
+        },
+        {
+          "productId": "honey_caramel",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 129
+    },
+    {
+      "id": "chili_sauce",
+      "name": "Chili Sauce",
+      "category": "tertiary",
+      "facilityId": "mexican",
+      "facilityName": "Mexican",
+      "baseTimeSec": 6840,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/mexican_restaurant/chili_sauce.png",
+      "ingredients": [
+        {
+          "productId": "tomato",
+          "qty": 3
+        },
+        {
+          "productId": "pepper",
+          "qty": 3
+        },
+        {
+          "productId": "sugar",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 130
+    },
+    {
+      "id": "burrito",
+      "name": "Burrito",
+      "category": "secondary",
+      "facilityId": "mexican",
+      "facilityName": "Mexican",
+      "baseTimeSec": 3420,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/mexican_restaurant/burrito.png",
+      "ingredients": [
+        {
+          "productId": "wheat",
+          "qty": 2
+        },
+        {
+          "productId": "tomato",
+          "qty": 1
+        },
+        {
+          "productId": "bacon",
+          "qty": 2
+        }
+      ],
+      "custom": false,
+      "order": 131
+    },
+    {
+      "id": "nachos",
+      "name": "Nachos",
+      "category": "tertiary",
+      "facilityId": "mexican",
+      "facilityName": "Mexican",
+      "baseTimeSec": 10260,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/mexican_restaurant/nachos.png",
+      "ingredients": [
+        {
+          "productId": "pepper",
+          "qty": 2
+        },
+        {
+          "productId": "cheese",
+          "qty": 1
+        },
+        {
+          "productId": "potato_chips",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 132
+    },
+    {
+      "id": "taco",
+      "name": "Taco",
+      "category": "tertiary",
+      "facilityId": "mexican",
+      "facilityName": "Mexican",
+      "baseTimeSec": 5100,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/mexican_restaurant/taco.png",
+      "ingredients": [
+        {
+          "productId": "corn",
+          "qty": 3
+        },
+        {
+          "productId": "tomato",
+          "qty": 2
+        },
+        {
+          "productId": "pepper",
+          "qty": 2
+        },
+        {
+          "productId": "cream",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 133
+    },
+    {
+      "id": "eraser",
+      "name": "Eraser",
+      "category": "secondary",
+      "facilityId": "stationery",
+      "facilityName": "Stationery",
+      "baseTimeSec": 6840,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/stationary_factory/eraser.png",
+      "ingredients": [
+        {
+          "productId": "rubber_tree",
+          "qty": 3
+        }
+      ],
+      "custom": false,
+      "order": 134
+    },
+    {
+      "id": "sticky_notes",
+      "name": "Sticky Notes",
+      "category": "tertiary",
+      "facilityId": "stationery",
+      "facilityName": "Stationery",
+      "baseTimeSec": 8520,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/stationary_factory/sticky_notes.png",
+      "ingredients": [
+        {
+          "productId": "paper",
+          "qty": 3
+        },
+        {
+          "productId": "glue",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 135
+    },
+    {
+      "id": "bulletin_board",
+      "name": "Bulletin Board",
+      "category": "tertiary",
+      "facilityId": "stationery",
+      "facilityName": "Stationery",
+      "baseTimeSec": 9660,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/stationary_factory/bulletin_board.png",
+      "ingredients": [
+        {
+          "productId": "cork_oak",
+          "qty": 3
+        },
+        {
+          "productId": "paper",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 136
+    },
+    {
+      "id": "highlighter_pen",
+      "name": "Highlighter Pen",
+      "category": "quaternary",
+      "facilityId": "stationery",
+      "facilityName": "Stationery",
+      "baseTimeSec": 10800,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/stationary_factory/highlighter_pen.png",
+      "ingredients": [
+        {
+          "productId": "cotton",
+          "qty": 3
+        },
+        {
+          "productId": "nylon_thread",
+          "qty": 1
+        },
+        {
+          "productId": "plastic",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 137
+    },
+    {
+      "id": "table",
+      "name": "Table",
+      "category": "secondary",
+      "facilityId": "furniture",
+      "facilityName": "Furniture",
+      "baseTimeSec": 13680,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/furniture_factory/table.png",
+      "ingredients": [
+        {
+          "productId": "pine",
+          "qty": 3
+        }
+      ],
+      "custom": false,
+      "order": 138
+    },
+    {
+      "id": "chair",
+      "name": "Chair",
+      "category": "tertiary",
+      "facilityId": "furniture",
+      "facilityName": "Furniture",
+      "baseTimeSec": 10260,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/furniture_factory/chair.png",
+      "ingredients": [
+        {
+          "productId": "plastic",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 139
+    },
+    {
+      "id": "couch",
+      "name": "Couch",
+      "category": "tertiary",
+      "facilityId": "furniture",
+      "facilityName": "Furniture",
+      "baseTimeSec": 20520,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/furniture_factory/couch.png",
+      "ingredients": [
+        {
+          "productId": "pine",
+          "qty": 2
+        },
+        {
+          "productId": "cotton_fabric",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 140
+    },
+    {
+      "id": "flip_flops",
+      "name": "Flip Flops",
+      "category": "tertiary",
+      "facilityId": "shoe",
+      "facilityName": "Shoe",
+      "baseTimeSec": 5100,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/shoe_factory/flip_flops.png",
+      "ingredients": [
+        {
+          "productId": "rubber",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 141
+    },
+    {
+      "id": "sandals",
+      "name": "Sandals",
+      "category": "quaternary",
+      "facilityId": "shoe",
+      "facilityName": "Shoe",
+      "baseTimeSec": 6840,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/shoe_factory/sandals.png",
+      "ingredients": [
+        {
+          "productId": "cork_oak",
+          "qty": 3
+        },
+        {
+          "productId": "nylon_thread",
+          "qty": 1
+        }
+      ],
+      "custom": false,
+      "order": 142
+    },
+    {
+      "id": "pendant",
+      "name": "Pendant",
+      "category": "secondary",
+      "facilityId": "jewellery_store",
+      "facilityName": "Jewellery Store",
+      "baseTimeSec": 1800,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/jewellery_store/pendant.png",
+      "ingredients": [
+        {
+          "productId": "silver_ore",
+          "qty": 9
+        }
+      ],
+      "custom": false,
+      "order": 143
+    },
+    {
+      "id": "bronze_ore",
+      "name": "Bronze Ore",
+      "category": "primary",
+      "facilityId": "mine",
+      "facilityName": "Mine",
+      "baseTimeSec": 0,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/ingots_foundry/bronze_ore.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 144
+    },
+    {
+      "id": "silver_ore",
+      "name": "Silver Ore",
+      "category": "primary",
+      "facilityId": "mine",
+      "facilityName": "Mine",
+      "baseTimeSec": 0,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/ingots_foundry/silver_ore.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 145
+    },
+    {
+      "id": "gold_ore",
+      "name": "Gold Ore",
+      "category": "primary",
+      "facilityId": "mine",
+      "facilityName": "Mine",
+      "baseTimeSec": 0,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/ingots_foundry/gold_ore.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 146
+    },
+    {
+      "id": "platinum_ore",
+      "name": "Platinum Ore",
+      "category": "primary",
+      "facilityId": "mine",
+      "facilityName": "Mine",
+      "baseTimeSec": 0,
+      "yieldQty": 1,
+      "herdSize": 0,
+      "variable": false,
+      "chance": "",
+      "image": "images/ingots_foundry/platinum_ore.png",
+      "ingredients": [],
+      "custom": false,
+      "order": 147
+    }
+  ],
+  "facilities": [
+    {
+      "id": "field",
+      "name": "Field",
+      "type": "field",
+      "maxUpgrade": 0,
+      "baseShelves": 0,
+      "order": 0
+    },
+    {
+      "id": "fruits_isle",
+      "name": "Fruits Isle",
+      "type": "island",
+      "maxUpgrade": 31,
+      "baseShelves": 0,
+      "order": 1,
+      "travelTimeSec": 14400
+    },
+    {
+      "id": "olivia_isle",
+      "name": "Olivia Isle",
+      "type": "island",
+      "maxUpgrade": 31,
+      "baseShelves": 0,
+      "order": 2,
+      "travelTimeSec": 25200
+    },
+    {
+      "id": "tropica_isle",
+      "name": "Tropica Isle",
+      "type": "island",
+      "maxUpgrade": 31,
+      "baseShelves": 0,
+      "order": 3,
+      "travelTimeSec": 32400
+    },
+    {
+      "id": "fisherman_s_isle",
+      "name": "Fisherman's Isle",
+      "type": "island",
+      "maxUpgrade": 31,
+      "baseShelves": 0,
+      "order": 4,
+      "travelTimeSec": 28800
+    },
+    {
+      "id": "bonita_isle",
+      "name": "Bonita Isle",
+      "type": "island",
+      "maxUpgrade": 31,
+      "baseShelves": 0,
+      "order": 5,
+      "travelTimeSec": 36000
+    },
+    {
+      "id": "foundry",
+      "name": "Foundry",
+      "type": "factory",
+      "maxUpgrade": 53,
+      "baseShelves": 6,
+      "order": 6
+    },
+    {
+      "id": "cow_shed",
+      "name": "Cow Shed",
+      "type": "farm",
+      "maxUpgrade": 0,
+      "baseShelves": 0,
+      "order": 7,
+      "animalCount": 18
+    },
+    {
+      "id": "chicken_coop",
+      "name": "Chicken Coop",
+      "type": "farm",
+      "maxUpgrade": 0,
+      "baseShelves": 0,
+      "order": 8,
+      "animalCount": 18
+    },
+    {
+      "id": "sheep_farm",
+      "name": "Sheep Farm",
+      "type": "farm",
+      "maxUpgrade": 0,
+      "baseShelves": 0,
+      "order": 9,
+      "animalCount": 12
+    },
+    {
+      "id": "apiary",
+      "name": "Apiary",
+      "type": "farm",
+      "maxUpgrade": 0,
+      "baseShelves": 0,
+      "order": 10,
+      "animalCount": 12
+    },
+    {
+      "id": "pig_farm",
+      "name": "Pig Farm",
+      "type": "farm",
+      "maxUpgrade": 0,
+      "baseShelves": 0,
+      "order": 11,
+      "animalCount": 12
+    },
+    {
+      "id": "duck_feeder",
+      "name": "Duck Feeder",
+      "type": "farm",
+      "maxUpgrade": 0,
+      "baseShelves": 0,
+      "order": 12
+    },
+    {
+      "id": "feed_mill",
+      "name": "Feed Mill",
+      "type": "factory",
+      "maxUpgrade": 13,
+      "baseShelves": 6,
+      "order": 13
+    },
+    {
+      "id": "bakery",
+      "name": "Bakery",
+      "type": "factory",
+      "maxUpgrade": 53,
+      "baseShelves": 6,
+      "order": 14
+    },
+    {
+      "id": "dairy",
+      "name": "Dairy",
+      "type": "factory",
+      "maxUpgrade": 53,
+      "baseShelves": 6,
+      "order": 15
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "type": "factory",
+      "maxUpgrade": 53,
+      "baseShelves": 6,
+      "order": 16
+    },
+    {
+      "id": "textile",
+      "name": "Textile",
+      "type": "factory",
+      "maxUpgrade": 53,
+      "baseShelves": 6,
+      "order": 17
+    },
+    {
+      "id": "tailor_shop",
+      "name": "Tailor Shop",
+      "type": "factory",
+      "maxUpgrade": 53,
+      "baseShelves": 6,
+      "order": 18
+    },
+    {
+      "id": "snack",
+      "name": "Snack",
+      "type": "factory",
+      "maxUpgrade": 53,
+      "baseShelves": 6,
+      "order": 19
+    },
+    {
+      "id": "fast_food",
+      "name": "Fast Food",
+      "type": "factory",
+      "maxUpgrade": 53,
+      "baseShelves": 6,
+      "order": 20
+    },
+    {
+      "id": "paper",
+      "name": "Paper",
+      "type": "factory",
+      "maxUpgrade": 53,
+      "baseShelves": 6,
+      "order": 21
+    },
+    {
+      "id": "ice_cream",
+      "name": "Ice Cream",
+      "type": "factory",
+      "maxUpgrade": 53,
+      "baseShelves": 6,
+      "order": 22
+    },
+    {
+      "id": "pastry",
+      "name": "Pastry",
+      "type": "factory",
+      "maxUpgrade": 53,
+      "baseShelves": 6,
+      "order": 23
+    },
+    {
+      "id": "jam",
+      "name": "Jam",
+      "type": "factory",
+      "maxUpgrade": 53,
+      "baseShelves": 6,
+      "order": 24
+    },
+    {
+      "id": "rubber",
+      "name": "Rubber",
+      "type": "factory",
+      "maxUpgrade": 53,
+      "baseShelves": 6,
+      "order": 25
+    },
+    {
+      "id": "food_processing",
+      "name": "Food Processing",
+      "type": "factory",
+      "maxUpgrade": 53,
+      "baseShelves": 6,
+      "order": 26
+    },
+    {
+      "id": "plastic",
+      "name": "Plastic",
+      "type": "factory",
+      "maxUpgrade": 53,
+      "baseShelves": 6,
+      "order": 27
+    },
+    {
+      "id": "household_goods",
+      "name": "Household Goods",
+      "type": "factory",
+      "maxUpgrade": 53,
+      "baseShelves": 6,
+      "order": 28
+    },
+    {
+      "id": "candy",
+      "name": "Candy",
+      "type": "factory",
+      "maxUpgrade": 53,
+      "baseShelves": 6,
+      "order": 29
+    },
+    {
+      "id": "mexican",
+      "name": "Mexican",
+      "type": "factory",
+      "maxUpgrade": 53,
+      "baseShelves": 6,
+      "order": 30
+    },
+    {
+      "id": "stationery",
+      "name": "Stationery",
+      "type": "factory",
+      "maxUpgrade": 53,
+      "baseShelves": 6,
+      "order": 31
+    },
+    {
+      "id": "furniture",
+      "name": "Furniture",
+      "type": "factory",
+      "maxUpgrade": 53,
+      "baseShelves": 6,
+      "order": 32
+    },
+    {
+      "id": "shoe",
+      "name": "Shoe",
+      "type": "factory",
+      "maxUpgrade": 53,
+      "baseShelves": 6,
+      "order": 33
+    },
+    {
+      "id": "jewellery_store",
+      "name": "Jewellery Store",
+      "type": "factory",
+      "maxUpgrade": 53,
+      "baseShelves": 6,
+      "order": 34
+    },
+    {
+      "id": "mine",
+      "name": "Mine",
+      "type": "mine",
+      "maxUpgrade": 0,
+      "baseShelves": 0,
+      "order": 535
+    },
+    {
+      "id": "train_1",
+      "name": "First Train",
+      "type": "train",
+      "maxUpgrade": 31,
+      "baseShelves": 0,
+      "order": 536
+    },
+    {
+      "id": "train_2",
+      "name": "Second Train",
+      "type": "train",
+      "maxUpgrade": 31,
+      "baseShelves": 0,
+      "order": 537
+    },
+    {
+      "id": "train_3",
+      "name": "Third Train",
+      "type": "train",
+      "maxUpgrade": 31,
+      "baseShelves": 0,
+      "order": 538
+    }
+  ]
+}
