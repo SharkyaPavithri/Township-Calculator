@@ -1,0 +1,67 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.township.calculator"
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.township.calculator"
+        minSdk 24
+        targetSdk 34
+        versionCode 4
+        versionName "1.4"
+    }
+
+    signingConfigs {
+        release {
+            storeFile file("township-release.jks")
+            storePassword "township-release"
+            keyAlias "township"
+            keyPassword "township-release"
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    sourceSets {
+        main {
+            assets.srcDirs = ["build/web-assets"]
+        }
+    }
+}
+
+tasks.register("copyWebAssets", Copy) {
+    from "../../src/main/resources"
+    into "build/web-assets"
+    exclude "township.apk"
+}
+
+tasks.named("preBuild").configure {
+    dependsOn "copyWebAssets"
+}
+
+configurations.configureEach {
+    resolutionStrategy {
+        force "org.jetbrains.kotlin:kotlin-stdlib:1.8.22"
+        force "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.22"
+        force "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.22"
+    }
+}
+
+dependencies {
+    implementation "androidx.appcompat:appcompat:1.7.0"
+    implementation "androidx.webkit:webkit:1.12.1"
+    implementation "androidx.activity:activity:1.9.3"
+}
