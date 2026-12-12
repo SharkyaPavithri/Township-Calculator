@@ -1,0 +1,12 @@
+{
+  "name": "township-calculator",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node src/test/acceptance.js",
+    "catalog": "node src/main/tools/build-catalog.js",
+    "apk": "node src/main/tools/publish-apk.js",
+    "apk:build": "node src/main/tools/build-apk.js && node src/main/tools/publish-apk.js"
+  }
+}
